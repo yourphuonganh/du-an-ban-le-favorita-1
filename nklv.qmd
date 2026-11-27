@@ -32,6 +32,30 @@ Tệp nhật ký ghi nhận tiến trình làm việc, thực nghiệm xây dự
 
 ---
 
+## [2026-11-27 23:55] - Xây Dựng Biểu Đồ Ma Trận Quản Trị Tồn Kho Kết Hợp ABC-XYZ Chuẩn Khoa Học Dữ Liệu
+
+- **Môi trường & Tệp tác động:**
+  - **Môi trường:** Python 3.12/3.14 (Venv), Matplotlib 3.11.2, Antigravity IDE.
+  - **Tệp tác động:**
+    - [figures/ma_tran_abc_xyz.png](file:///c:/Users/SURFACE/Documents/PROJECT7/figures/ma_tran_abc_xyz.png) (Tệp hình ảnh ma trận độ phân giải cao 300 DPI)
+    - [generate_abc_xyz.py](file:///c:/Users/SURFACE/Documents/PROJECT7/generate_abc_xyz.py) (Script Python sinh đồ họa chuyên nghiệp)
+    - [nklv.qmd](file:///c:/Users/SURFACE/Documents/PROJECT7/nklv.qmd)
+
+- **Mục tiêu phiên làm việc:**
+  1. Trực quan hóa ma trận chiến lược tồn kho kết hợp hai chiều **ABC** (theo quy luật Pareto 80/20 về doanh thu) và **XYZ** (theo hệ số biến thiên $CV$ về mức độ biến động nhu cầu).
+  2. Làm nổi bật 4 nhóm trọng tâm chiến lược theo yêu cầu của nghiên cứu:
+     - **Nhóm AX:** Hàng thiết yếu, ổn định (`Grocery I`, `Beverages`) $\rightarrow$ Tiếp tế tự động liên tục (VMI / Continuous Replenishment), min safety stock.
+     - **Nhóm AY:** Hàng tươi sống hạn ngắn (`Meats`, `Produce`, `Dairy`) $\rightarrow$ Dự báo động bằng học máy theo chu kỳ 48 giờ để giảm hao hụt / hủy hàng.
+     - **Nhóm AZ:** Hàng mùa vụ, lễ hội (`Celebration`, `Liquor/Wine`) $\rightarrow$ Quản trị theo mô hình Newsvendor với hợp đồng bao tiêu và cam kết trả lại hàng tồn.
+     - **Nhóm CZ:** Hàng chậm luân chuyển (`Books`, `Baby Care`, `Ladieswear`) $\rightarrow$ Chuỗi cung ứng kéo (Just-in-Time), bán hàng đa kênh Click & Collect, không lưu kho an toàn tại điểm bán.
+
+- **Nội dung kỹ thuật đã hoàn thành:**
+  - Thiết kế cấu trúc đồ họa lưới 9 ô (Grid $3 \times 3$) với hệ màu semantic chuẩn quốc tế (Xanh ngọc - An toàn; Cam - Rủi ro hao hụt; Tím - Mùa vụ; Xám xanh - Tối ưu vốn lưu động).
+  - Tự động wrap chữ, canh chỉnh khoảng cách trục và xuất file ảnh chất lượng cao 300 DPI tại `figures/ma_tran_abc_xyz.png`.
+  - Cung cấp mã nguồn nhúng ảnh và bảng diễn giải chi tiết cho người học chèn vào báo cáo Quarto.
+
+---
+
 ## [2026-11-19 08:03] - Xác Thực Đồng Bộ Thành Công 100% Lên GitHub Repository yourphuonganh/du-an-ban-le-favorita-1
 
 - **Môi trường & Tệp tác động:**
