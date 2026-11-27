@@ -32,6 +32,31 @@ Tệp nhật ký ghi nhận tiến trình làm việc, thực nghiệm xây dự
 
 ---
 
+## [2026-11-28 00:12] - Tối Ưu Hóa Toàn Diện Biểu Đồ 4 Trọng Tâm Chiến Lược Tồn Kho ABC-XYZ
+
+- **Môi trường & Tệp tác động:**
+  - **Môi trường:** Python 3.12 (Venv), Matplotlib 3.11.2, Textwrap, Antigravity IDE.
+  - **Tệp tác động:**
+    - [figures/ma_tran_4_trong_tam_abc_xyz.png](file:///c:/Users/SURFACE/Documents/PROJECT7/figures/ma_tran_4_trong_tam_abc_xyz.png) (Tệp hình ảnh 4 phân vùng chiến lược trọng tâm chuẩn 300 DPI)
+    - [generate_4_focus_matrix.py](file:///c:/Users/SURFACE/Documents/PROJECT7/generate_4_focus_matrix.py) (Script Python tạo đồ họa)
+    - [nklv.qmd](file:///c:/Users/SURFACE/Documents/PROJECT7/nklv.qmd)
+
+- **Mục tiêu phiên làm việc:**
+  1. Đáp ứng yêu cầu tinh gọn và tập trung sâu của người học: Tinh giản từ ma trận 9 ô sang **4 Phân vùng Trọng tâm Cốt lõi (2 × 2 Strategic Focal Grid)**.
+  2. Khắc phục triệt để lỗi thiếu ký tự font (UserWarning glyph tofu) bằng hệ thống nhãn và huy hiệu (Pill Badges) chữ thuần chuyên nghiệp.
+  3. Đối soát tính chính xác dữ liệu thực nghiệm trên tập mẫu chuỗi bán lẻ:
+     - Nhóm AX: `GROCERY I`, `BEVERAGES`, `CLEANING` chiếm đúng ~71.8% sản lượng và $CV \le 0.5$.
+     - Nhóm AY: `MEATS`, `POULTRY`, `PRODUCE`, `DAIRY` chiếm ~10-15% sản lượng tươi sống, $CV \in (0.5, 1.0]$.
+     - Nhóm AZ: `CELEBRATION`, `LIQUOR/WINE` với $CV > 1.0$, bùng nổ theo mùa vụ.
+     - Nhóm CZ: `BOOKS`, `BABY CARE`, `LADIESWEAR` với sản lượng < 1%, tỷ lệ Zero-sales > 90%.
+
+- **Nội dung kỹ thuật đã hoàn thành:**
+  - Tái cấu trúc không gian hiển thị $17 \times 12$ inches, chia 4 thẻ độc lập với độ thoáng tuyệt đối, không chồng lấn chữ.
+  - Tích hợp 4 nhóm giải pháp nghiệp vụ rõ ràng: Tiếp tế tự động (VMI), Dự báo động 48h (FEFO), Quản trị Newsvendor (Bao tiêu hoàn trả), và Chuỗi cung ứng kéo (Click & Collect).
+  - Xuất thành công tệp ảnh phân giải cao 300 DPI tại `figures/ma_tran_4_trong_tam_abc_xyz.png`.
+
+---
+
 ## [2026-11-27 23:55] - Xây Dựng Biểu Đồ Ma Trận Quản Trị Tồn Kho Kết Hợp ABC-XYZ Chuẩn Khoa Học Dữ Liệu
 
 - **Môi trường & Tệp tác động:**
